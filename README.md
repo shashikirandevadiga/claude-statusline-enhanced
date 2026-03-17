@@ -1,10 +1,12 @@
-# claude-statusline-enhanced
+# claude-statusline
 
-An enhanced statusline for [Claude Code](https://claude.ai/code), built on top of [kamranahmedse/claude-statusline](https://github.com/kamranahmedse/claude-statusline).
+Configure your Claude Code statusline to show limits, directory, git info and more
+
+![claude-statusline preview](assets/preview.png)
 
 ## What's New
 
-On top of the original current/weekly rate limit display, this version adds:
+Built on top of [kamranahmedse/claude-statusline](https://github.com/kamranahmedse/claude-statusline), this version adds:
 
 - **Extra usage tracking** — shows your paid overage spend (`$5.71/$20.00`) with a color-coded bar
 - **Color thresholds** — all bars transition green → yellow → red based on usage (configurable)
@@ -22,7 +24,7 @@ On top of the original current/weekly rate limit display, this version adds:
 **1. Copy the script**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/shashikirandevadiga/claude-statusline-enhanced/main/bin/statusline.sh \
+curl -fsSL https://raw.githubusercontent.com/shashikirandevadiga/claude-statusline/main/bin/statusline.sh \
   -o ~/.claude/statusline.sh && chmod +x ~/.claude/statusline.sh
 ```
 
