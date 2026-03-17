@@ -64,9 +64,8 @@ By default, bars turn yellow at 50% and red at 80%. Override in `~/.claude/setti
 
 ## Credits
 
-Built on top of [kamranahmedse/claude-statusline](https://github.com/kamranahmedse/claude-statusline) by [@kamranahmedse](https://github.com/kamranahmedse).
-
-Extended by [Shashikiran Devadiga](https://github.com/shashikirandevadiga).
+Built on top of [kamranahmedse/claude-statusline](https://github.com/kamranahmedse/claude-statusline) by 
+[Shashikiran Devadiga](https://github.com/shashikirandevadiga).
 
 ## License
 
